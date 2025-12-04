@@ -2,8 +2,6 @@
 
 FROM rocker/verse:4.2.2
 
-MAINTAINER Nicolas Casajus <nicolas.casajus@fondationbiodiversite.fr>
-
 
 ## Update system dependencies ----
 

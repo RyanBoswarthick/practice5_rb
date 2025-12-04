@@ -1,24 +1,24 @@
 name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
-add_ecoregions|function|7244cc97422440cd|||||||||||||||
-count_ecoregions|function|e879909f888c4ff9|||||||||||||||
-eco_list|stem|32c8383b3aa033db|fd124750f8d6cb71|30a6b095e09a8d44|1765548930||t19317.6554034249s|cc4673e5b23865e9|11994|rds|local|vector|||0.056||
-eco_list_path|stem|a08a49f3517004a2|78ba8babbbc2a48c|bb8a0c1dee79d377|-1986054606|/Users/nicolas/Desktop/practice4/data/wildfinder/wildfinder-ecoregions_list.csv|t19317.6549672187s|931ac1d7e82563bd|77589|file|local|vector|||0.132||
-eco_list_path_url|stem|f15968772aa2f4bc|8cebe3ca75a0f9c8|602c5378d62b59c4|-135592267|https://raw.githubusercontent.com/rdatatoolbox/datarepo/main/data/wildfinder/wildfinder-ecoregions_list.csv|t19317.6359437385s||0|url|local|vector|||0.001||
-n_ecoregions_by_sp|stem|6adfc813372dd429|419055c10342b9d6|011741b8b6a6e1ba|732345184||t19317.6554061743s|c84d5c2d39c525c2|268|rds|local|vector|||0.016||
-n_ecoregions_plot|stem|2537ca3290259bb7|a340d479b31b97b0|94c11b3ab4c7a47e|922518182||t19317.6554067934s|aeaf10c9736f30d5|44655|rds|local|vector|||0.017||
-n_ecoregions_plot_png|stem|8845372e8a932cb1|2ef8b7272c07c70b|83ec4429159fb5a0|1082919156|/Users/nicolas/GitHub/workshops/practice3/figures/n_ecoregions_plot.png|t19317.6360072171s|45421f2e14690f42|68288|file|local|vector|||0.464||
-plot_counts|function|155ffb2b79c14cd3|||||||||||||||
-read_eco_list|function|c809327d534083fd|||||||||||||||
-read_sp_eco|function|c809327d534083fd|||||||||||||||
-read_sp_list|function|c809327d534083fd|||||||||||||||
-report|stem|806f158510788683|a54ce0da970187ce|7d215e3d1afb3409|-237041703|index.html*index.Rmd|t19317.6549677278s|8b19eeff58c925e5|718996|file|local|vector|||0.637||
-save_plot|function|725a7358a707daf9|||||||||||||||
-select_species|function|7ef3d76f65dd6810|||||||||||||||
-selected_sp|stem|146004731621110c|e1254b8258f51eae|1f6ac1b367244075|1980071292||t19317.655405363s|a1eb2c1cc7ef6b38|294|rds|local|vector|||0.052||
-selected_sp_w_eco|stem|7fe141fae31184bb|78a4b2b676fc2def|ebf85d2229cf6664|-794725153||t19317.6554058844s|3b5b3e2a13861126|3980|rds|local|vector|||0.035||
-sp_eco|stem|ae3c149d8eeea930|f51587540c22c075|81cae90fd25f0df3|-1801950214||t19317.6554026241s|9dd617430d341660|732183|rds|local|vector|||0.472||
-sp_eco_path|stem|830afaec5eba31b4|d4c4c682503c61f1|a6bffbd90755f8f6|-152415607|/Users/nicolas/Desktop/practice4/data/wildfinder/wildfinder-ecoregions_species.csv|t19317.6549675268s|acdae835a60d497d|5201081|file|local|vector|||1.168||
-sp_eco_path_url|stem|90bae1a0673e442a|18828feaf6a29930|602c5378d62b59c4|1229809794|https://raw.githubusercontent.com/rdatatoolbox/datarepo/main/data/wildfinder/wildfinder-ecoregions_species.csv|t19317.6544216039s||0|url|local|vector|||0.001||
-sp_list|stem|88edabe0c2c10fb1|bd51a7cab01c028f|c1cb0c14f31dc530|52058069||t19317.6554046641s|207ab2aaea365247|117706|rds|local|vector|||0.061||
-sp_list_path|stem|7818d9fc2461d2d6|23e6662d04d12d15|64e76acb7074063a|-370747036|/Users/nicolas/Desktop/practice4/data/wildfinder/wildfinder-mammals_list.csv|t19317.6549675631s|e254a69fbf4780fe|525725|file|local|vector|||0.203||
-sp_list_path_url|stem|0a879372502574ad|ab50fc7650b1827b|602c5378d62b59c4|2039106345|https://raw.githubusercontent.com/rdatatoolbox/datarepo/main/data/wildfinder/wildfinder-mammals_list.csv|t19317.6359461897s||0|url|local|vector|||0||
+sp_eco_path_url|stem|03c44250e54fe0aa|1ccfed738cbd30ee|2c530c1562a7fbd1|66985601|https://raw.githubusercontent.com/rdatatoolbox/datarepo/main/data/wildfinder/wildfinder-ecoregions_species.csv|t20426.4580583699s||0|url|local|vector|||0||
+eco_list_path_url|stem|438abe5b2f7ae7cd|5b9a5d47f3e86e64|2c530c1562a7fbd1|-1812637785|https://raw.githubusercontent.com/rdatatoolbox/datarepo/main/data/wildfinder/wildfinder-ecoregions_list.csv|t20426.4580610856s||0|url|local|vector|||0||
+sp_list_path_url|stem|9158eaa9c17da98d|bd2edd2163316cce|2c530c1562a7fbd1|2126140859|https://raw.githubusercontent.com/rdatatoolbox/datarepo/main/data/wildfinder/wildfinder-mammals_list.csv|t20426.4580649526s||0|url|local|vector|||0||
+sp_eco_path|stem|aa4cddc923db2a6d|598f5cc3b3963032|69ca1a07f37d6e4e|-1173819857|C:/Users/rboswarthick/Desktop/PhD stuff/CEFE/Formation CEFE/Formation CESAB/practice5_rb/data/wildfinder/wildfinder-ecoregions_species.csv|t20426.4580878687s|s5551127b|5551127|file|local|vector|||1.97||
+eco_list_path|stem|0ed253d1ff462388|4166dcb07741ad1d|7829a9fa8a3d982f|-80696995|C:/Users/rboswarthick/Desktop/PhD stuff/CEFE/Formation CEFE/Formation CESAB/practice5_rb/data/wildfinder/wildfinder-ecoregions_list.csv|t20426.4580920328s|s78388b|78388|file|local|vector|||0.33||
+sp_list_path|stem|041b7edd9353761e|5436ff3b51855ae3|9c659b165edc14a0|802326381|C:/Users/rboswarthick/Desktop/PhD stuff/CEFE/Formation CEFE/Formation CESAB/practice5_rb/data/wildfinder/wildfinder-mammals_list.csv|t20426.4580989729s|s530662b|530662|file|local|vector|||0.58||
+sp_eco|stem|25fd98a7fd8a7b4a|3b2320c6074c3747|416aa8891906c018|640910818||t20426.4581088728s|s732180b|732180|rds|local|vector|||0.64||
+eco_list|stem|de1b78112a226c35|81cbd6a59df265f9|4932e52047193978|-1480636591||t20426.4581095153s|s11990b|11990|rds|local|vector|||0.05||
+sp_list|stem|5949fd7f01d20e4d|0c3d98b8a585d033|018788ff1916e26f|517809835||t20426.4581101977s|s117699b|117699|rds|local|vector|||0.03||
+selected_sp|stem|02f0cd6b18687a7f|dff36d2b82384192|59bf7965d3cdcc45|-2101305120||t20426.4581104948s|s294b|294|rds|local|vector|||0||
+selected_sp_w_eco|stem|7a6ce2c19dd53884|41944598a8b9e8da|f34edb23be84576b|-1626713079||t20426.4581113411s|s3980b|3980|rds|local|vector|||0.01||
+n_ecoregions_by_sp|stem|498f49f09ed8afb6|bbc3c4d02b412fea|8f9b66a6be873eaf|-669175904||t20426.4581115201s|s269b|269|rds|local|vector|||0||
+n_ecoregions_plot|stem|d37e2766b06e0662|f6c2ca9619ab5e7c|9a63ec652ed8c2f6|-101536887||t20426.4581130373s|s231465b|231465|rds|local|vector|||0.03||
+n_ecoregions_plot_png|stem|959aefdcea3e5459|a6cf351e96f962fd|ee091c21a71ce273|31540596|C:/Users/rboswarthick/Desktop/PhD stuff/CEFE/Formation CEFE/Formation CESAB/practice5_rb/figures/n_ecoregions_plot.png|t20426.4581219531s|s67553b|67553|file|local|vector|||0.74||
+report|stem|8fb44b2034230f87|7069003a53131b35|d7070c65c0058be2|787668912|index.html*index.Rmd|t20426.4581380743s|s718604b|718604|file|local|vector|||1.41||
+read_sp_eco|function|b5c9de97f1a09cf2
+add_ecoregions|function|0e4d2a4e22da85f6
+read_eco_list|function|b5c9de97f1a09cf2
+save_plot|function|992ebcc3c652723e
+read_sp_list|function|b5c9de97f1a09cf2
+plot_counts|function|dbec40e330e96d3c
+count_ecoregions|function|82640c55bed4c38a
+select_species|function|174c6c59aacfa7da

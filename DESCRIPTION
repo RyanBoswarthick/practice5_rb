@@ -31,3 +31,4 @@ Imports:
     stats,
     tarchetypes,
     targets
+    visNetwork
